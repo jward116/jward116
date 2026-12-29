@@ -19,6 +19,7 @@ Type in a vehicle's VIN and see its details, safety recalls, owner complaints an
 
 **[Open the live demo](https://vin-decoder-ashen-three.vercel.app/?vin=1HGCM82633A004352)** · **[Read the code](https://github.com/jward116/vin-lookup)**
 
+- Government recall records use a different name for some vehicles, so a simple lookup of a 2020 Silverado shows no recalls. This finds them, and says which name it used.
 - The same Python code runs the web page and a command-line tool, with no framework, database or API key.
 - Recalls of the car itself are kept apart from recalls of parts sold for it, and "do not drive" warnings come first.
 - Automated tests cover the decoder and the web page, in a real browser.
