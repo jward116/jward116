@@ -17,7 +17,7 @@ Type in a vehicle's VIN and see its details, safety recalls, owner complaints an
   </picture>
 </a>
 
-**[Open the live demo](https://vin-decoder-ashen-three.vercel.app/?vin=1HGCM82633A004352)**
+**[Open the live demo](https://vin-decoder-ashen-three.vercel.app/?vin=1HGCM82633A004352)** · **[Read the code](https://github.com/jward116/vin-lookup)**
 
 - The same Python code runs the web page and a command-line tool, with no framework, database or API key.
 - Recalls of the car itself are kept apart from recalls of parts sold for it, and "do not drive" warnings come first.
