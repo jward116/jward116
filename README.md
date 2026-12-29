@@ -2,7 +2,7 @@
 
 I build web apps and data tools by directing AI coding tools. I set the requirements, read and edit the code (Python, JavaScript and SQL), and test the result before anyone relies on it.
 
-My background is 16 years in law enforcement, where a report has to match the evidence and hold up in court. I check AI output the same way.
+My background is 15 years in law enforcement, where a report has to match the evidence and hold up in court. I check AI output the same way.
 
 Open to full-time remote work: **[justin721ward@gmail.com](mailto:justin721ward@gmail.com)**
 
