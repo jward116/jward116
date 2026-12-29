@@ -30,7 +30,6 @@ The code for these is private.
 
 - **Fishing map.** A map for a few friends that keeps working with no phone signal. Waypoints and catches are saved on the phone and sync once it is back online. Lake depth lines are drawn from U.S. Geological Survey measurements.<br>*TypeScript, Next.js, PostgreSQL, MapLibre*
 - **Motocross track directory.** Midwest tracks, races and riders, fed by programs that collect and check the facts. The site is offline for now.<br>*TypeScript, Next.js, PostgreSQL, Python*
-- **Spec checker.** An AI model reads motorcycle makers' own spec pages. Code then rejects numbers that can't be right and leaves a blank instead of a guess.<br>*Python, GitHub Actions*
 
 ## How I work with AI
 
